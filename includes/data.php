@@ -1,10 +1,6 @@
 <?php
-<<<<<<< HEAD
 // ---------- SETTINGS ----------
 const MIN_NAME_LENGTH = 4;                // change 4 to 8 for the live challenge
-=======
-const MIN_NAME_LENGTH = 4;         
->>>>>>> origin/main
 
 // DATA (multidimensional associative arrays) 
 $events = [
