@@ -51,7 +51,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         exit;
     }
 
-    $errors = $result['errors'];
+    $errors = array_values($result['errors']);
 }
 
 $flashSuccess = isset($_SESSION['flash_success']) && is_string($_SESSION['flash_success'])
