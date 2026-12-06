@@ -25,6 +25,7 @@ $escape = static fn (string $value): string => htmlspecialchars($value, ENT_QUOT
 $postString = static fn (string $key): string =>
     isset($_POST[$key]) && is_string($_POST[$key]) ? $_POST[$key] : '';
 
+// Form was submitted
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     foreach (array_keys($form) as $field) {
         $form[$field] = $postString($field);
