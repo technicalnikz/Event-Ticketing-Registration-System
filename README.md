@@ -3,8 +3,8 @@
 
 GATEPASS is a PHP 8+ and MySQL event booking application. Copy the project into
 `MAMP/htdocs/<your-folder>/`, import `database/schema.sql` into a database named
-`gatepass_db`, and open `http://localhost:8888/<your-folder>/`. The default
-database connection uses MAMP's `root` account with an empty password. The
+`gatepass_db`, and open `http://localhost/<your-folder>/`. The default database
+connection uses MAMP's `root` account with password `root` on port `3306`. The
 `uploads/` folder must be writable by PHP.
 
 ## Main pages
